@@ -1,0 +1,26 @@
+#!/bin/bash
+# Script 1: System Identity Report
+# Author: Your Name
+# Description: Displays basic system information
+
+STUDENT_NAME="Your Name"
+SOFTWARE="Python"
+
+# System info
+KERNEL=$(uname -r)
+USER_NAME=$(whoami)
+UPTIME=$(uptime -p)
+DATE=$(date)
+DISTRO=$(grep PRETTY_NAME /etc/os-release | cut -d= -f2)
+
+# Output
+echo "===================================="
+echo " Open Source Audit - $STUDENT_NAME"
+echo "===================================="
+echo "Software : $SOFTWARE"
+echo "Kernel   : $KERNEL"
+echo "User     : $USER_NAME"
+echo "Distro   : $DISTRO"
+echo "Uptime   : $UPTIME"
+echo "Date     : $DATE"
+echo "License  : GNU/Linux (GPL based)"
